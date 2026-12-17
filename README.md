@@ -1,3 +1,8 @@
+# React app on EC2, deployed to S3
+
+Flow: EC2 → clone → install → test → build → S3
+
+```bash
 # 1. Install Git and npm (once per instance)
 sudo yum install git npm -y
 
@@ -16,3 +21,8 @@ npm run build
 
 # 6. Upload the build to S3
 aws s3 cp ./build s3://cloudfrontpushkar-bucket/ --recursive
+```
+
+## Before you run these
+- Allow port 3000 in the EC2 security group, then open `http://<EC2-public-IP>:3000`.
+- The instance needs an IAM role (or credentials) with write access to the bucket.
