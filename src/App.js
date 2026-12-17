@@ -7,7 +7,6 @@ function App() {
     <div className="App">
       <header>
         <a className="brand" href="https://cloudkida.com">Cloud<span>Kida</span></a>
-        <a className="nav" href="https://prod.cloudkida.com/login">Log in</a>
       </header>
       <main>
         <p className="eyebrow">Hands-on cloud labs</p>
